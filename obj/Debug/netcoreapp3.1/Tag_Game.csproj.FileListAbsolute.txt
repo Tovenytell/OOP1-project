@@ -1,0 +1,14 @@
+/Users/tovenytell/Documents/Visual studios/Objektorienterad programmering/Tag_Game/Tag_Game/obj/Debug/netcoreapp3.1/Tag_Game.csproj.AssemblyReference.cache
+/Users/tovenytell/Documents/Visual studios/Objektorienterad programmering/Tag_Game/Tag_Game/obj/Debug/netcoreapp3.1/Tag_Game.GeneratedMSBuildEditorConfig.editorconfig
+/Users/tovenytell/Documents/Visual studios/Objektorienterad programmering/Tag_Game/Tag_Game/obj/Debug/netcoreapp3.1/Tag_Game.AssemblyInfoInputs.cache
+/Users/tovenytell/Documents/Visual studios/Objektorienterad programmering/Tag_Game/Tag_Game/obj/Debug/netcoreapp3.1/Tag_Game.AssemblyInfo.cs
+/Users/tovenytell/Documents/Visual studios/Objektorienterad programmering/Tag_Game/Tag_Game/obj/Debug/netcoreapp3.1/Tag_Game.csproj.CoreCompileInputs.cache
+/Users/tovenytell/Documents/Visual studios/Objektorienterad programmering/Tag_Game/Tag_Game/bin/Debug/netcoreapp3.1/Tag_Game
+/Users/tovenytell/Documents/Visual studios/Objektorienterad programmering/Tag_Game/Tag_Game/bin/Debug/netcoreapp3.1/Tag_Game.deps.json
+/Users/tovenytell/Documents/Visual studios/Objektorienterad programmering/Tag_Game/Tag_Game/bin/Debug/netcoreapp3.1/Tag_Game.runtimeconfig.json
+/Users/tovenytell/Documents/Visual studios/Objektorienterad programmering/Tag_Game/Tag_Game/bin/Debug/netcoreapp3.1/Tag_Game.runtimeconfig.dev.json
+/Users/tovenytell/Documents/Visual studios/Objektorienterad programmering/Tag_Game/Tag_Game/bin/Debug/netcoreapp3.1/Tag_Game.dll
+/Users/tovenytell/Documents/Visual studios/Objektorienterad programmering/Tag_Game/Tag_Game/bin/Debug/netcoreapp3.1/Tag_Game.pdb
+/Users/tovenytell/Documents/Visual studios/Objektorienterad programmering/Tag_Game/Tag_Game/obj/Debug/netcoreapp3.1/Tag_Game.dll
+/Users/tovenytell/Documents/Visual studios/Objektorienterad programmering/Tag_Game/Tag_Game/obj/Debug/netcoreapp3.1/Tag_Game.pdb
+/Users/tovenytell/Documents/Visual studios/Objektorienterad programmering/Tag_Game/Tag_Game/obj/Debug/netcoreapp3.1/Tag_Game.genruntimeconfig.cache
